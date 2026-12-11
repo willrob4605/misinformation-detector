@@ -1,2 +1,2 @@
-ISOT test cross-entropy: 0.0460
-ISOT test accuracy: 0.9854
+ISOT test cross-entropy: 0.0420
+ISOT test accuracy: 0.9868
